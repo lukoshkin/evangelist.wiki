@@ -1,4 +1,4 @@
-# Evangelist
+[under development]
 
 `evangelist`, a.k.a. `evn`, is a somewhat plugin manager with
 sensible configurations for zsh, bash, Vim, Tmux, and Jupyter.
